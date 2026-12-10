@@ -1,0 +1,13 @@
+streamlit
+ollama
+pandas
+python-docx
+PyMuPDF
+striprtf
+fpdf2
+Pillow
+pytesseract
+chromadb
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
